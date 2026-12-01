@@ -1,4 +1,4 @@
-# Integrated Project Timeline: US Caribbean Multi-Gear Calibration Study
+# Integrated Project Overview and Timeline: US Caribbean Multi-Gear Calibration Study
 
 * **Project Period:** October 1, 2026 – September 30, 2028 (FY2027 – FY2028)  
 * **Lead Organizations:** Katherine Overly, Steve Smith, Ryan Caillouet, Matthew Campbell&nbsp;  
@@ -120,5 +120,4 @@ A comprehensive randomized block field study across 0-450m to quantify relative 
 
 ---
 author: Katherine Overly - NOAA Affiliate
-      time: '2026-11-23T16:01:59.557Z'
 ---
