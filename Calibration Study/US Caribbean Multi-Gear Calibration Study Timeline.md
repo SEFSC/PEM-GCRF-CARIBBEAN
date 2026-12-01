@@ -12,7 +12,7 @@
 
 Stock assessments for many tropical marine reef fish species in the U.S. Caribbean (Puerto Rico and the U.S. Virgin Islands) are currently ranked as "data-poor" due to the absence of reliable, long-term catch-effort time series. This includes commercially and ecologically vital deepwater reef fishes such as queen snapper (*Etelis oculatus*) and silk snapper (*Lutjanus vivanus*), which are among the top landed finfish in the region and serve as indicator species for managing broader stock complexes.
 
-Currently, NOAA SEFSC and its regional partners rely on two primary single-gear, fishery-independent surveys to generate size-structured abundance indices across distinct depth zones:
+Currently, NOAA SEFSC and its regional partners rely on two primary single-gear, fishery-independent surveys to generate size-structured abundance data across distinct depth zones:
 
 <u>Puerto Rico Deepwater Reef Fish Survey ($50\text{--}450\text{ m}$) & Shallow Water Extension ($20\text{--}50\text{ m}$):</u>
 
